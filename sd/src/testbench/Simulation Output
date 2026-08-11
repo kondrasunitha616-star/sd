@@ -1,0 +1,50 @@
+SMART DELIVERY ROBOT SIMULATION
+
+Test 1: RESET
+Robot is stopped.
+
+Test 2: STOP COMMAND
+Command = 00
+Left Motor  = 0
+Right Motor = 0
+Robot Stopped = 1
+
+Test 3: FORWARD COMMAND
+Command = 01
+Left Motor  = 1
+Right Motor = 1
+Robot Stopped = 0
+
+Test 4: LEFT COMMAND
+Command = 10
+Left Motor  = 0
+Right Motor = 1
+
+Test 5: RIGHT COMMAND
+Command = 11
+Left Motor  = 1
+Right Motor = 0
+
+Test 6: OBSTACLE DETECTED
+Obstacle = 1
+Left Motor  = 0
+Right Motor = 0
+Robot Stopped = 1
+
+Test 7: OBSTACLE REMOVED
+Obstacle = 0
+Command = 01
+Left Motor  = 1
+Right Motor = 1
+
+Test 8: DELIVERY START
+Delivery Start = 1
+Robot enters DELIVERY state.
+
+Test 9: DELIVERY COMPLETE
+Delivery Done = 1
+Robot Stopped = 1
+
+------------------------------------------
+SMART DELIVERY ROBOT SIMULATION COMPLETE
+------------------------------------------
